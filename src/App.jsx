@@ -5,7 +5,8 @@ function App() {
     <div className="App">
       <header className="App-header">
         <img src={reactLogo} className="logo react" alt="React logo" />
-        <h1>Hello from Amplify</h1>
+        <h1>Hello World</h1>
+        <h3>CSE 5234 Lab 3</h3>
       </header>
     </div>
   );
